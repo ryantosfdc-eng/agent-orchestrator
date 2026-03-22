@@ -1,0 +1,18 @@
+projects:
+  - name: Project Planner
+    repo: ryantosfdc-eng/project-planner
+    local_path: ~/project-planner
+    type: salesforce
+    branch_prefix: claude/
+    test_command: "sf apex run test --code-coverage --result-format human"
+    deploy_command: "sf project deploy start -o personal92"
+    description: "Salesforce project planning app with Kanban, Gantt, templates, and notifications"
+
+  - name: School Timetable
+    repo: ryanto/school-timetable
+    local_path: ~/school-timetable
+    type: web-app
+    branch_prefix: claude/
+    test_command: "npx tsc --noEmit"
+    deploy_command: "git push origin main (Vercel auto-deploys)"
+    description: "Next.js school timetable management system"
